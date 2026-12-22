@@ -150,7 +150,10 @@ function App() {
           <div className="section-grid">
             <div><h2>Beyond the<br /><span>day-to-day work.</span></h2></div>
             <div className="about-content">
-              <h3>Achievements</h3><p>Our team secured 2nd position in Hacktoberfest, conducted by COSC.</p>
+              <h3>Achievements & Recognition</h3>
+              <p>Qualified GATE 2024.</p>
+              <p>Received a Certificate of Appreciation from TCS for outstanding contributions to the TCS–DaVita engagement.</p>
+              <p>Our team secured 2nd position in Hacktoberfest, conducted by COSC.</p>
               <h3>Co-curricular</h3><p>Student Coordinator for Sudhee Technical Fest, CBIT (2023); Publicity Volunteer for Sudhee Technical Fest, CBIT (2022).</p>
               <h3>Certifications</h3><p>Generative AI Leader · Associate Cloud Engineer · Web Development 101 – Getting Started with JavaScript (Pupilfirst).</p>
             </div>
