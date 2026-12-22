@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect, useState } from "react";
 import "./App.css";
 
 const skills = [
@@ -38,14 +38,17 @@ const projects = [
 ];
 
 function App() {
+  const [theme, setTheme] = useState(() => localStorage.getItem("portfolio-theme") || "dark");
+  useEffect(() => { localStorage.setItem("portfolio-theme", theme); }, [theme]);
+
   return (
-    <div className="portfolio">
+    <div className="portfolio" data-theme={theme}>
       <header className="site-header">
         <a className="brand" href="#home" aria-label="Ashish Golla home"><span className="brand-mark">AG</span><span>Ashish Golla<span className="brand-dot">.</span></span></a>
         <nav className="nav-links" aria-label="Main navigation">
           <a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
         </nav>
-        <a className="header-cta" href="mailto:ashishgolla2003@gmail.com">Let's talk <span>↗</span></a>
+        <div className="header-actions"><button className="theme-toggle" type="button" onClick={() => setTheme(theme === "dark" ? "light" : "dark")} aria-label={theme === "dark" ? "Switch to light theme" : "Switch to dark theme"}>{theme === "dark" ? "☀ Light" : "☾ Dark"}</button><a className="header-cta" href="mailto:ashishgolla2003@gmail.com">Let's talk <span>↗</span></a></div>
       </header>
 
       <main>
@@ -151,8 +154,8 @@ function App() {
             <div><h2>Beyond the<br /><span>day-to-day work.</span></h2></div>
             <div className="about-content">
               <h3>Achievements & Recognition</h3>
-              <p>Qualified GATE 2024.</p>
-              <p>Received a Certificate of Appreciation from TCS for outstanding contributions to the TCS–DaVita engagement.</p>
+              <div className="recognition-item"><span className="recognition-icon">G</span><div><h4>GATE 2024 Qualified</h4><p>Qualified the Graduate Aptitude Test in Engineering (GATE) 2024.</p></div></div>
+              <div className="recognition-item"><span className="recognition-icon">★</span><div><h4>Certificate of Appreciation · TCS–DaVita</h4><p>Recognized by Tata Consultancy Services for outstanding contributions towards the TCS–DaVita engagement.</p></div></div>
               <p>Our team secured 2nd position in Hacktoberfest, conducted by COSC.</p>
               <h3>Co-curricular</h3><p>Student Coordinator for Sudhee Technical Fest, CBIT (2023); Publicity Volunteer for Sudhee Technical Fest, CBIT (2022).</p>
               <h3>Certifications</h3><p>Generative AI Leader · Associate Cloud Engineer · Web Development 101 – Getting Started with JavaScript (Pupilfirst).</p>
