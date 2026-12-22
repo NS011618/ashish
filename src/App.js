@@ -158,7 +158,12 @@ function App() {
               <div className="recognition-item"><span className="recognition-icon">★</span><div><h4>Certificate of Appreciation · Project Reggie</h4><p>Recognized by Tata Consultancy Services for outstanding contributions towards Project Reggie.</p></div></div>
               <p>Our team secured 2nd position in Hacktoberfest, conducted by COSC.</p>
               <h3>Co-curricular</h3><p>Student Coordinator for Sudhee Technical Fest, CBIT (2023); Publicity Volunteer for Sudhee Technical Fest, CBIT (2022).</p>
-              <h3>Certifications</h3><p>Generative AI Leader · Associate Cloud Engineer · Web Development 101 – Getting Started with JavaScript (Pupilfirst).</p>
+              <h3>Licenses & Certifications</h3>
+              <div className="recognition-item"><span className="recognition-icon">G</span><div><h4>Generative AI Leader Certification</h4><p>Google · Issued Jan 2026 · Expires Jan 2029</p></div></div>
+              <div className="recognition-item"><span className="recognition-icon">G</span><div><h4>Associate Cloud Engineer Certification</h4><p>Google · Issued May 2025 · Expires May 2028</p></div></div>
+              <div className="recognition-item"><span className="recognition-icon">P</span><div><h4>Software Developer</h4><p>PURVIEW · Issued Dec 2024</p></div></div>
+              <div className="recognition-item"><span className="recognition-icon">S</span><div><h4>Smart Coder</h4><p>Smart Interviews · Issued Jan 2024</p></div></div>
+              <div className="recognition-item"><span className="recognition-icon">P</span><div><h4>Pupil First School</h4><p>Pupilfirst · Issued Jan 2023</p></div></div>
             </div>
           </div>
         </section>
