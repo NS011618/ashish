@@ -155,7 +155,7 @@ function App() {
             <div className="about-content">
               <h3>Achievements & Recognition</h3>
               <div className="recognition-item"><span className="recognition-icon">G</span><div><h4>GATE 2024 Qualified</h4><p>Qualified the Graduate Aptitude Test in Engineering (GATE) 2024.</p></div></div>
-              <div className="recognition-item"><span className="recognition-icon">★</span><div><h4>Certificate of Appreciation · TCS–DaVita</h4><p>Recognized by Tata Consultancy Services for outstanding contributions towards the TCS–DaVita engagement.</p></div></div>
+              <div className="recognition-item"><span className="recognition-icon">★</span><div><h4>Certificate of Appreciation · Project Reggie</h4><p>Recognized by Tata Consultancy Services for outstanding contributions towards Project Reggie.</p></div></div>
               <p>Our team secured 2nd position in Hacktoberfest, conducted by COSC.</p>
               <h3>Co-curricular</h3><p>Student Coordinator for Sudhee Technical Fest, CBIT (2023); Publicity Volunteer for Sudhee Technical Fest, CBIT (2022).</p>
               <h3>Certifications</h3><p>Generative AI Leader · Associate Cloud Engineer · Web Development 101 – Getting Started with JavaScript (Pupilfirst).</p>
