@@ -12,6 +12,20 @@ const skills = [
 
 const projects = [
   {
+    name: "NS OS Core",
+    type: "Personal · Experimental OS",
+    description: "Experimental operating system with UEFI bootloader, kernel and graphical desktop environment.",
+    tags: ["UEFI", "Kernel", "System Programming"],
+    icon: "▣"
+  },
+  {
+    name: "Folio PDF",
+    type: "Personal · Web toolkit",
+    description: "Online PDF and document processing toolkit.",
+    tags: ["PDF", "Document Processing", "Firebase"],
+    icon: "▤"
+  },
+  {
     name: "Surgi View",
     type: "Web · Healthcare",
     description: "Built a web platform for KIMS Hospital to manage patient records and surgery videos, using Firebase for data storage and integration. Designed a clean, user-friendly interface for hospital staff.",
@@ -137,8 +151,8 @@ function App() {
         <section className="projects-section" id="projects">
           <div className="section-wrap">
             <div className="section-kicker">04 / PROJECTS</div>
-            <div className="section-heading"><h2>Selected work<br /><span>and things I've built.</span></h2><p>Projects from healthcare, machine learning, online voting, and e-learning.</p></div>
-            <div className="projects-grid">{projects.map((project, i) => <article className="project-card" key={project.name}><div className="project-top"><span>0{i + 1} / PROJECT</span><span className="project-status">{project.type}</span></div><div className="project-visual"><span>{["✚", "⌁", "✓", "▤"][i]}</span><small>{project.type}</small></div><h3>{project.name}</h3><p>{project.description}</p><div className="project-tags">{project.tags.map(tag => <span key={tag}>{tag}</span>)}</div></article>)}</div>
+            <div className="section-heading"><h2>Selected work<br /><span>and things I've built.</span></h2><p>Personal engineering projects alongside work in healthcare, machine learning, online voting, and e-learning.</p></div>
+            <div className="projects-grid">{projects.map((project, i) => <article className="project-card" key={project.name}><div className="project-top"><span>0{i + 1} / PROJECT</span><span className="project-status">{project.type}</span></div><div className="project-visual"><span>{project.icon || ["✚", "⌁", "✓", "▤"][i - 2]}</span><small>{project.type}</small></div><h3>{project.name}</h3><p>{project.description}</p><div className="project-tags">{project.tags.map(tag => <span key={tag}>{tag}</span>)}</div></article>)}</div>
           </div>
         </section>
 
